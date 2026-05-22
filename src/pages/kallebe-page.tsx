@@ -68,6 +68,7 @@ const galleryImages = [
 
   // Claro
   { url: '/images/claro/c1.JPG', category: 'Suíça', caption: 'gallery.capSuica' },
+  { url: '/images/claro/luca.jpeg', category: 'Suíça', caption: 'gallery.capSuica' },
 
   // Ravecchia (Swiss late chapter & records)
   { url: '/images/ravecchia/r2.jpg', category: 'Suíça', caption: 'gallery.capSuica' },
