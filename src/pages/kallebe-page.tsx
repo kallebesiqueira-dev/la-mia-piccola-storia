@@ -518,10 +518,10 @@ export function KallebePage() {
                 onMouseLeave={reset3DTilt}
                 className="relative transition-all duration-300 cursor-pointer"
               >
-                <img 
-                  src="/images/brasil/b2.JPEG" 
-                  alt="Kallebe Gallo Infância" 
-                  className="w-full h-80 object-contain rounded-2xl group-hover:scale-102 transition duration-500" 
+                <img
+                  src="/images/brasil/b2.JPEG"
+                  alt="Kallebe Gallo Infância"
+                  className="w-full h-80 object-contain rounded-[40%] group-hover:scale-102 transition duration-500"
                 />
               </div>
             </div>
@@ -569,9 +569,9 @@ export function KallebePage() {
                     alt="Kallebe Gallo Atacante" 
                     className="w-full h-48 object-contain rounded-xl hover:scale-102 transition duration-300"
                   />
-                  <img 
-                    src="/images/brasil/b1.JPEG" 
-                    alt="Kallebe Gallo Entrevista" 
+                  <img
+                    src="/images/brasil/b1.JPEG"
+                    alt="Kallebe Gallo Entrevista"
                     className="w-full h-48 object-contain rounded-xl hover:scale-102 transition duration-300"
                   />
                 </div>
