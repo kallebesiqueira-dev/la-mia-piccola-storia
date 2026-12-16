@@ -85,6 +85,12 @@ node scripts/screenshots.mjs
 
 Webdesigner: [Kallebe Gallo - etzahweb.com](https://www.etzahweb.com)
 
+## 🌐 Live site
+
+<p align="center"><img src="docs/live-preview.jpg" alt="Current capture of https://la-mia-piccola-storia.vercel.app" width="900"></p>
+
+<p align="center"><sub>Current capture of https://la-mia-piccola-storia.vercel.app (12/2026)</sub></p>
+
 ## 🧩 Architecture & UML
 
 > Diagrams written in [Mermaid](https://mermaid.js.org), derived from the code (schema and dependencies) and rendered natively by GitHub.
