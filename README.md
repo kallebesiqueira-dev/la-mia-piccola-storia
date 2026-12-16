@@ -1,5 +1,16 @@
 # La mia piccola storia - Kallebe Gallo
 
+<p align="center">
+  <a href="https://la-mia-piccola-storia.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-7C3AED?style=for-the-badge" alt="Live demo"></a>
+  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React 19">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP">
+  <img src="https://img.shields.io/badge/license-MIT-A855F7?style=for-the-badge" alt="license">
+</p>
+
+
 Premium biographical website built with React 19, TypeScript, Vite 8 and TailwindCSS 4, featuring elegant micro-animations via Framer Motion and GSAP. Dedicated to the soccer career and spiritual journey of Kallebe Gallo.
 
 ## Preview
@@ -73,3 +84,15 @@ node scripts/screenshots.mjs
 ---
 
 Webdesigner: [Kallebe Gallo - etzahweb.com](https://www.etzahweb.com)
+
+---
+
+<div align="center">
+
+**Built by [Kallebe Gallo](https://github.com/kallebesiqueira-dev)** · Full-Stack AI Engineer · co-founder of [CTRL Agency](https://ctrlagency.dev)
+
+If you find this project useful, please ⭐ **star the repo** and [**follow me on GitHub**](https://github.com/kallebesiqueira-dev) for more.
+
+[Portfolio](https://kallebegallo.ctrlagency.dev) · [LinkedIn](https://www.linkedin.com/in/kallebe-gallo-a55b01211) · [Email](mailto:kallebesiqueira@gmail.com)
+
+</div>
