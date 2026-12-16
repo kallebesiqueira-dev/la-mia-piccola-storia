@@ -85,6 +85,24 @@ node scripts/screenshots.mjs
 
 Webdesigner: [Kallebe Gallo - etzahweb.com](https://www.etzahweb.com)
 
+## 🧩 Architecture & UML
+
+> Diagrams written in [Mermaid](https://mermaid.js.org), derived from the code (schema and dependencies) and rendered natively by GitHub.
+
+### Architecture
+
+```mermaid
+flowchart LR
+    V([Visitor]) --> APP[React 19 + Vite]
+    APP --> I18N[i18next<br/>language detector]
+    APP --> SEC[Scroll chapters]
+    SEC --> GS[GSAP ScrollTrigger]
+    SEC --> FM[Framer Motion]
+    APP --> TW[Tailwind CSS 4]
+    APP -->|deploy| V[Vercel]
+```
+
+
 ---
 
 <div align="center">
